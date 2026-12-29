@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="An open-access library of scholarly books in science, mathematics, and philosophy.">
+  <title>Science and Philosophy Open Library</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="catalog.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="shell nav">
+      <a class="brand" href="./" aria-label="Science and Philosophy Open Library home">
+        <span class="brand-mark" aria-hidden="true">S<span>&amp;</span>P</span>
+        <span>Science and Philosophy<br><strong>Open Library</strong></span>
+      </a>
+      <nav aria-label="Main navigation"><a href="./#catalog">Catalog</a><a href="./#about">About</a></nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="intro">
+      <div class="shell hero">
+        <p class="eyebrow">An independent scholarly library</p>
+        <h1>Science and Philosophy<br><em>Open Library</em></h1>
+        <p class="lede">Books at the intersection of mathematics, the physical sciences, philosophy, and cosmology. Freely accessible editions, with source material and reproducible research when available.</p>
+        <a class="primary" href="#catalog">Explore the catalog <span aria-hidden="true">↓</span></a>
+      </div>
+    </section>
+    <section class="shell catalog" id="catalog" aria-labelledby="catalog-heading">
+      <div class="section-head"><h2 id="catalog-heading">The catalog</h2><p id="count" aria-live="polite"></p></div>
+      <div class="filters">
+        <label class="search-label">Search the library<input id="search" type="search" placeholder="Title, author, or subject"></label>
+        <label class="filter-label">Subject<select id="subject"><option value="">All subjects</option></select></label>
+      </div>
+      <div id="books" class="books"></div>
+      <p id="empty" hidden>No titles match your search.</p>
+      <noscript>Enable JavaScript to browse the searchable catalog.</noscript>
+    </section>
+    <section class="shell about" id="about">
+      <h2>About the library</h2>
+      <div><p>The Science and Philosophy Open Library brings together scholarly monographs and longer-form research at the boundaries of science and philosophy. The aim is to make books available without a paywall and to support careful scholarship, transparency, and independent study.</p>
+      <p>Each released title can include a readable PDF, its preferred citation, edition history, and links to source files, computational supplements, and archival records. Reuse rights are specified separately for each work.</p></div>
+    </section>
+  </main>
+  <footer><div class="shell footer"><span>Science and Philosophy Open Library</span><a href="#main">Back to top ↑</a></div></footer>
+  <template id="detail"><section class="shell detail"><a class="back" href="./#catalog">← Back to catalog</a><div id="book-detail"></div></section></template>
+</body>
+</html>
